@@ -1,0 +1,167 @@
+@font-face {
+  font-family: font1;
+  src: url(./assets/fonts/pro/SF-Pro-Display-Bold.otf);
+}
+@font-face {
+  font-family: font1-l;
+  src: url(./assets/fonts/pro/SF-Pro-Display-Regular.otf);
+}
+@font-face {
+  font-family: font2;
+  src: url(./assets/fonts/SimplicityFont/SC.otf);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  width: 100%;
+  height: 100%;
+}
+body{
+ background-color: rgb(252, 250, 248);
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  padding: 0.1rem 0.5rem;
+  align-items: center;
+  background-color: transparent;
+}
+nav h2{
+font-family: font1;
+font-size: 29px;
+}
+nav ul{
+  display: flex;
+  gap: 20px;
+
+}
+nav ul a{
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-family: font1-l;
+  font-weight: 400;
+}
+nav button{
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  display: flex;
+  gap: 10px;
+  font-family: font1;
+  border: none;
+}
+
+ .centertext{
+
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 4pc;
+     background: radial-gradient(circle at 30% 30%, #ff7ac7 0%, transparent 60%),
+              radial-gradient(circle at 70% 40%, #ffb56b 0%, transparent 60%),
+              radial-gradient(circle at 50% 80%, #8c67ff 0%, transparent 60%);
+  
+ 
+ }
+ .centertext img{
+  width: 400px;
+  object-fit: cover;
+  margin: 0 auto;
+ }
+
+.centertext .TextCenter{
+  width: 40%;
+  margin: 0 auto;
+ 
+  
+  text-align: center;
+}
+.TextCenter h4{
+  font-size: 19px;
+  font-family: font2;
+  letter-spacing: 1.9px;
+}
+.TextCenter h1{
+  font-size: 45px;
+  font-family: font1-l;
+  margin-bottom: 0.3rem;
+}
+.TextCenter p{
+  font-size: 18px;
+  margin-bottom: 2rem;
+  font-family: font1-1;
+  letter-spacing: -0.4px;
+}
+.TextCenter button{
+   padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+ margin-left: 11px;
+  font-family: font1;
+  border: none;
+}
+
+    
+.Section2{
+  margin-top: 3rem;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  display: flex;
+  gap: 20px;
+  padding: 3rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.Section2 .textsDesigned{
+  font-size: 20px;
+  width:450px;
+  font-family: font1;
+  font-weight: 800;
+}
+.Section2 .textsDesigned span{
+  font-family: font2;
+  letter-spacing: 1.98x;
+}
+.Section2 .textsDesigned span{
+  font-size: 40px;
+}
+.Section2 .Peragraptext {
+  width: 20%;
+}
+section .Peragraptext  p{
+  padding: 0.5rem;
+  width: 100%;
+  font-weight: 700;
+  letter-spacing: 0.1px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.Cards{
+   padding: 3rem; 
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+.Cards .card{
+  width: 22%;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+ background-color: #f6f6f6;
+}
+.card h1{
+  font-size: 28px;
+  font-family: font1;
+}
+.card p{
+  font-size: 10px;
+  font-family: font1-l;
+}
